@@ -1,0 +1,44 @@
+{
+  "country_code": "KOR",
+  "country_name": "Korea, Republic of",
+  "year": 2009,
+  "hour_count": 8760,
+  "long_term_mean_cf": 0.18244811399584823,
+  "main_vmbt_minimum_duration_rule": "duration_h > 24",
+  "main_vmbt_event_counts_by_q": {
+    "0.10": 2,
+    "0.15": 4,
+    "0.20": 8,
+    "0.25": 12,
+    "0.30": 20,
+    "0.35": 30,
+    "0.40": 37,
+    "0.45": 46,
+    "0.50": 54,
+    "0.55": 60,
+    "0.60": 61,
+    "0.65": 61,
+    "0.70": 59,
+    "0.75": 54
+  },
+  "left_continuation_q": [
+    0.65,
+    0.7,
+    0.75
+  ],
+  "right_continuation_q": [
+    0.6,
+    0.65,
+    0.7,
+    0.75
+  ],
+  "ramp_percentiles_percentage_points": {
+    "P90": 5.150419175624847,
+    "P95": 7.009343877434728,
+    "P99": 10.95770275592803
+  },
+  "ramp_reference_period": "2000-2025 all valid consecutive hourly pairs",
+  "vmbt_main_rule": "Each q row is filled only during formal VMBT events with duration >24 h; no instantaneous CF threshold test is used.",
+  "duration_strip_rule": "Uses the full formal duration of the q=0.75 event covering each hour, including cross-year portions.",
+  "source_selection": "Previously verified multivariate-medoid country-year; no visual reselection."
+}

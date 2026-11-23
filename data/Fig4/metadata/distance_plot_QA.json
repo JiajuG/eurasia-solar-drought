@@ -1,0 +1,10 @@
+{
+  "n_china_pixels": 3073,
+  "median_relief_500_pct": 43.94225840806081,
+  "median_relief_1000_pct": 80.85105874328666,
+  "median_gain_500_to_1000_pp": 35.49362338524197,
+  "gain_p75_pp": 39.242843829428615,
+  "gain_p70_pp": 38.4455345968105,
+  "fraction_positive_gain": 1.0,
+  "correlation_500_1000": 0.7535234107462172
+}

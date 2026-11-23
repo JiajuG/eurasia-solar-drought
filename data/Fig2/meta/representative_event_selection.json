@@ -1,0 +1,14 @@
+{
+  "regional_event_id": "ab650b045f0c397d234c748382ed4c4193f63cb2",
+  "drought_type": "blue",
+  "coverage_quantile": "P95",
+  "selection_rule": "Among complete Blue/Orange/Red P95 events with duration >=7 h and an interior peak, select the event with the largest peak Queen-connected component (largest_component_pixel_count_queen). Ties are resolved by largest-component fraction and event ID.",
+  "event_start_utc": "2011-03-16 03:30:00+00:00",
+  "peak_coverage_time_utc": "2011-03-16 07:30:00+00:00",
+  "event_end_utc_inclusive": "2011-03-16 09:30:00+00:00",
+  "duration_hours": 7,
+  "peak_coverage_fraction": 0.2055210918114144,
+  "largest_component_pixel_count_queen": 2002,
+  "largest_component_fraction_queen": 0.6042861454874736,
+  "largest_component_area_fraction_of_domain": 0.12419354838709677
+}
