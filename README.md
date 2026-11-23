@@ -1,4 +1,4 @@
-# Eurasian solar drought figures
+# Eurasian solar drought
 
 Plotting code and processed data for the figures in the Eurasian solar drought study.
 
